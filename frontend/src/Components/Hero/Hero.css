@@ -1,0 +1,231 @@
+    .hero {
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+        border-radius: 130px 130px 0 0;
+        background-color: #f0f4f8;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        right: -256px;
+        top: -29px;
+        width: 800px;
+        height: 800px;
+        background: linear-gradient(135deg, #1a3b5e 0%, #0d2a4a 100%);
+        border-radius: 80px 0 0 80px;
+        transform: rotate(20deg);
+        z-index: 0;
+    }
+
+
+ 
+    .hero-header, .hero-body {
+        position: relative;
+        z-index: 1;
+    }
+    .hero-header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+  
+    .hero::before {
+        content: "";
+        position: absolute;
+        left: -50px;
+        bottom: -50px;
+        width: 300px;
+        height: 300px;
+        background: rgba(13, 42, 74, 0.05);
+        border-radius: 50%;
+        z-index: 0;
+    }
+.hero-header h1{
+    margin-left: 147px;
+    margin-top: 19px;
+    font-size: 21px;
+    font-weight: bold;
+    color: #0d1b2a; 
+}
+.hero-header-middle ul {
+    display: flex;
+    flex-direction: row; 
+    gap: 30px; 
+    list-style: none; /* remove dots */
+    cursor: pointer;
+    margin-top: 32px;
+    font-weight: bold;
+     color: #64748b
+}
+.sign-in {
+    width: 69px;
+    border-radius: 9px;
+    margin-right: 100px;
+    margin-top: 14px;
+    height: 27px;
+    font-size: 12px;
+    background-color: #0d1b2a;
+    color: white;
+    border: none;
+}
+.hero-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100%;
+   
+    
+}
+.hero-left {
+    display: flex;
+      justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.hero-left p{
+    font-size: 65px;
+    font-weight: bold;
+    color: #0d1b2a;
+    font-family: sans-serif;
+    padding-left: 165px;
+    margin-top: -78px;
+
+}
+
+.hero-left h2 {
+    color: #64748b;
+    font-size: 18px;
+    margin-top: -46px;
+    margin-left: -22px;
+}
+
+.hero-search input::placeholder {
+    color: #888;
+}
+.hero-search {
+    position: relative;
+    width: 316px;
+    margin-left: -121px;
+    margin-top: 10px;
+}
+
+.hero-search input {
+    width: 100%;
+    padding: 12px 50px 12px 15px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+
+.search-btn {
+    position: absolute;
+    top: 50%;
+    right: -42px;
+    transform: translateY(-50%);
+    width: 34px;
+    height: 33px;
+    border-radius: 50%;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-popular{
+    margin-top: 40px;
+    margin-left: 150px;
+
+}
+.hero-popular h3{
+    color: #0d1b2a;
+    font-family: sans-serif;
+
+}
+.tags ul {
+    display: flex;
+    flex-wrap: wrap;  
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.tags li {
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 20px;
+    color:  #2563eb;
+    background-color: rgb(239, 232, 232);
+}
+.hero-right{
+    width: 50%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-1 {
+
+    position: relative;
+    width: 111%;
+    height: 52%;
+    margin-top: -134px;
+    right: -154px;
+    display: flex;
+
+}
+
+.main-card {
+        position: absolute;
+    width: 300px;
+    /* height: 400px; */
+    height: 392px;
+     background: white;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    overflow: hidden;
+}
+.main-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.second-card {
+position: absolute;
+    width: 308px;
+    height: 381px;
+    background: #2563eb;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    top: 56%;
+    left: 56%;
+    transform: translate(-50%, -50%) rotate(5deg);
+    z-index: 2;
+    backdrop-filter: blur(5px);
+    
+}
+.third-card {
+position: absolute;
+    width: 305px;
+    height: 349px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    top: 64%;
+    left: 62%;
+    transform: translate(-50%, -50%) rotate(11deg);
+    z-index: 1;
+    backdrop-filter: blur(5px);
+}
